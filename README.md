@@ -3,16 +3,12 @@
 ## معلومات الكتاب
 
 **العنوان:** غياث الملهوف في الفرق بين الملتحي والمنتوف  
-**Title:** The Relief of the Distressed in the Difference Between the Bearded and the Shaven
 
 **المؤلف:** أحمد بن عبد الحميد  
-**Author:** Ahmad ibn Abdul Hamid
 
 **الناشر:** غير محدد  
-**Publisher:** غير محدد
 
 **سنة النشر:** غير محدد  
-**Year:** غير محدد
 
 ## نبذة عن الكتاب
 
